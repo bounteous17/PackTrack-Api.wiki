@@ -1,3 +1,3 @@
-## Introduction to the API
+## Introduction
 1. [Motivation](https://github.com/bounteous/PackTrack-Api/wiki/Motivations)
 1. [Objectives](https://github.com/bounteous/PackTrack-Api/wiki/Objectives)

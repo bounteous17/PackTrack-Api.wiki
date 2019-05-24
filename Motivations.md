@@ -1,1 +1,1 @@
-a
+What motivated to start this project was the need to create a service that offers to be able to transmit content in a safe way and without losing control of the data. This service does not offer anonymity, although only a username and credentials are necessary to use it. In the case of really needing anonymity for any reason, the application can be used on the TOR protocol without creating any kind of limitation.

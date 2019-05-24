@@ -6,4 +6,6 @@ As mentioned in the "motivation" section, the encrypted content of the users is 
 
 In the worst case, a security breach would not directly affect the user, since no records of any kind are stored on the user, with the exception of the IP address from which it is connected. The information of the user's chats is encrypted with an encrypted key that only the user has under his control, so that the consequences would be minimal.
 
+Leaving aside fateful situations, the objective that this project will always guarantee, will be the maximum technologically possible security, provided that the user complies with adequate safety guidelines.
+
 ![alt text](http://cdn.shopify.com/s/files/1/2234/4465/products/c7ddb377bb4d37247c6d272566a5c05a.jpg)

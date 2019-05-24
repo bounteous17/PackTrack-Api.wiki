@@ -1,3 +1,5 @@
 What motivated to start this project was the need to create a service that offers to be able to transmit content in a safe way and without losing control of the data. This service does not offer anonymity, although only a username and credentials are necessary to use it. In the case of really needing anonymity for any reason, the application can be used on the TOR protocol without creating any kind of limitation.
 
 Do not detract from other types of services that provide similar services, because this project is not about reinventing the wheel, but to cover certain aspects that applications that we use every day have not yet been implemented or are not completely transparent in its use.
+
+The things done with love are motivating. That's why this project is part of me. I think that the current technology is more than enough to offer real security to the user, this is only achieved with transaction and with real facts and that you can be tested. That is why 100% of this service is open source, and if something characterizes the most important communities of free software is the ability of entrepreneurship to take the project in the right direction.

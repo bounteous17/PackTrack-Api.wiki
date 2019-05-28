@@ -6,4 +6,4 @@
 1. [Work method](https://github.com/bounteous/PackTrack-Api/wiki/Work-Method)
 
 ## Project development
-1. [Analisys of requirements](https://github.com/bounteous/PackTrack-Api/wiki/Work-Method)
+1. [Analisys of requirements](https://github.com/bounteous/PackTrack-Api/wiki/Analisys-of-requirements)

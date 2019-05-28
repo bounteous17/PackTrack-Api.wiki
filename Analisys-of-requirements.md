@@ -23,6 +23,16 @@ In case you're more into pictures, this app doesn't still have animated gif sear
 
 Those looking for extra privacy should check out the advanced guide policy. And if you want secrecy, try to lock your app with an additional passcode.
 
+Q: How the api process data requests?
+
+Secret chats use end-to-end encryption, thanks to which the api server don't have any data to disclose.
+
+To protect the data that is not covered by end-to-end encryption, PackTrack-Api uses a centered infrastructure. Cloud chat data is stored in a single server located in some place. The relevant decryption keys are split into parts and are never kept in the same place as the data that protect.
+
+Thanks to this structure, we can ensure that no single government or block of like-minded countries can intrude on people's privacy and freedom of expression. Telegram can be forced to give up data only if an issue is grave and universal enough to pass the scrutiny of several different legal systems around the world.
+
+To this day, we have disclosed 0 bytes of user data to third parties, including governments.
+
 ## Use cases
 
 Does being in the public spotlight shut you off from having a private life, forever, online? People living in poverty often don't participate fully in civil society not out of ignorance or apathy, but out of fear. If something you write were to get back to your boss, would you lose your job? If your social worker read about your opinion of the system, would she treat you differently? Anonymity gives a voice to the voiceless. Although it's often said that the poor do not use online access for civic engagement, failing to act in their self-interests, it is our hypothesis (based on personal conversations and anecdotal information) that it is precisely the “permanent record ” left online that keeps many of the poor from speaking out on the Internet. We hope to show people how to engage more safely online, and then at the end of the year, evaluate how online and offline civic engagement has changed, and how the population sees this continuing into the future.

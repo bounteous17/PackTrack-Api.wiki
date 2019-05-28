@@ -37,6 +37,33 @@ Q: Can I delete my messages?
 
 As of PackTrack-Api, you can always delete any messages you sent or received in any one-on-one conversation (it's only implemented on the api at the moment). You can also clear the entire chat history on both ends. On PackTrapc-App deleted messages do not leave a mark in the chat.
 
+## Non Functional requirements
+
+Q: What makes PackTrack-Api cool?
+
+PackTrack api intrastructure actually can have up to 200,000 active users using a powerful communication tool. Here are a few key features that make them stand out in the messaging world:
+
+Unified history
+Edit your messages after posting, delete them so that they disappear for everyone.
+
+Cross-platform availability
+Access your messages anytime, from any number of your mobile or desktop devices.
+
+Instant search
+Find the message you're looking for, even among millions. Filter by sender to make searching easier.
+
+Replies, mentions, hashtags
+Easily trace a conversation and keep communication efficient, no matter the group size.
+
+Smart notifications
+Receive notifications on every new created chat or similar.
+
+File sharing
+Send and receive files of any type, up to 1,5 GB in size each, access them instantly on your other devices.
+
+Customization via api
+Create custom tools for any specific needs using the API endpoints with your credentials.
+
 ## Use cases
 
 Does being in the public spotlight shut you off from having a private life, forever, online? People living in poverty often don't participate fully in civil society not out of ignorance or apathy, but out of fear. If something you write were to get back to your boss, would you lose your job? If your social worker read about your opinion of the system, would she treat you differently? Anonymity gives a voice to the voiceless. Although it's often said that the poor do not use online access for civic engagement, failing to act in their self-interests, it is our hypothesis (based on personal conversations and anecdotal information) that it is precisely the “permanent record ” left online that keeps many of the poor from speaking out on the Internet. We hope to show people how to engage more safely online, and then at the end of the year, evaluate how online and offline civic engagement has changed, and how the population sees this continuing into the future.

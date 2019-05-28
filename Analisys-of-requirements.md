@@ -64,6 +64,16 @@ Send and receive files of any type, up to 1,5 GB in size each, access them insta
 Customization via api
 Create custom tools for any specific needs using the API endpoints with your credentials.
 
+Q: How is PackTrack-Api different from WhatsApp?
+
+Unlike WhatsApp, this api is a cloud-based messenger with seamless sync. As a result, you can access your messages from several devices at once, including tablets and computers, and share a limited number of photos, videos and files (doc, zip, mp3, etc.) of up to 1,5 GB each. And if you don't want to store all that data on your device, you can always keep it in the cloud.
+
+Thanks to the server infrastructure and encryption, PackTrack-APi is faster and way more secure. On top of that, PackTrack-Api is free and will stay free with no ads, no subscription fees, forever.
+
+The API is open, and developers to create their own chating apps are welcome. The Api also allows, a platform for developers that allows anyone to easily build specialized tools for their own purpouses or integrate any services.
+
+And that‘s just the tip of the iceberg. Don’t forget to check out this paragraph for even more exclusive stuff.
+
 ## Use cases
 
 Does being in the public spotlight shut you off from having a private life, forever, online? People living in poverty often don't participate fully in civil society not out of ignorance or apathy, but out of fear. If something you write were to get back to your boss, would you lose your job? If your social worker read about your opinion of the system, would she treat you differently? Anonymity gives a voice to the voiceless. Although it's often said that the poor do not use online access for civic engagement, failing to act in their self-interests, it is our hypothesis (based on personal conversations and anecdotal information) that it is precisely the “permanent record ” left online that keeps many of the poor from speaking out on the Internet. We hope to show people how to engage more safely online, and then at the end of the year, evaluate how online and offline civic engagement has changed, and how the population sees this continuing into the future.

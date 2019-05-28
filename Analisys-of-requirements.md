@@ -29,7 +29,7 @@ Secret chats use end-to-end encryption, thanks to which the api server don't hav
 
 To protect the data that is not covered by end-to-end encryption, PackTrack-Api uses a centered infrastructure. Cloud chat data is stored in a single server located in some place. The relevant decryption keys are split into parts and are never kept in the same place as the data that protect.
 
-Thanks to this structure, we can ensure that no single government or block of like-minded countries can intrude on people's privacy and freedom of expression. Telegram can be forced to give up data only if an issue is grave and universal enough to pass the scrutiny of several different legal systems around the world.
+Thanks to this structure, we can ensure that no single government or block of like-minded countries can intrude on people's privacy and freedom of expression. The app can be forced to give up data only if an issue is grave and universal enough to pass the scrutiny of several different legal systems around the world.
 
 To this day, we have disclosed 0 bytes of user data to third parties, including governments.
 

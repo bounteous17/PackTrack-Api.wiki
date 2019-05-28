@@ -74,6 +74,16 @@ The API is open, and developers to create their own chating apps are welcome. Th
 
 And that‘s just the tip of the iceberg. Don’t forget to check out this paragraph for even more exclusive stuff.
 
+Q: What are your thoughts on internet privacy?
+
+Big internet companies like Facebook or Google have effectively hijacked the privacy discourse in the recent years. Their marketers managed to convince the public that the most important things about privacy are superficial tools that allow hiding your public posts from the people around you. Adding these superficial tools enables companies to calm down the public and change nothing in how they are turning over private data to marketers and other third parties.
+
+PackTrack-Api was developed in mind that the two most important components of Internet privacy should be instead:
+    Protecting your private conversations from snooping third parties, such as officials, employers, etc.
+    Protecting your personal data from third parties, such as marketers, advertisers, etc.
+
+This is what everybody should care about, and these are some of our top priorities. PackTrack-Api's aim is to create a truly free messenger, without the usual caveats. This means that instead of diverting public attention with low-impact settings, we can afford to focus on the real privacy issues that exist in the modern world.
+
 ## Use cases
 
 Does being in the public spotlight shut you off from having a private life, forever, online? People living in poverty often don't participate fully in civil society not out of ignorance or apathy, but out of fear. If something you write were to get back to your boss, would you lose your job? If your social worker read about your opinion of the system, would she treat you differently? Anonymity gives a voice to the voiceless. Although it's often said that the poor do not use online access for civic engagement, failing to act in their self-interests, it is our hypothesis (based on personal conversations and anecdotal information) that it is precisely the “permanent record ” left online that keeps many of the poor from speaking out on the Internet. We hope to show people how to engage more safely online, and then at the end of the year, evaluate how online and offline civic engagement has changed, and how the population sees this continuing into the future.

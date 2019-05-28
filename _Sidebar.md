@@ -5,5 +5,8 @@
 ## Project management
 1. [Work method](https://github.com/bounteous/PackTrack-Api/wiki/Work-Method)
 
+## Technologies-and-development-tools
+1. [Analisys of requirements](https://github.com/bounteous/PackTrack-Api/wiki/Technologies-and-development-tools)
+
 ## Project development
 1. [Analisys of requirements](https://github.com/bounteous/PackTrack-Api/wiki/Analisys-of-requirements)

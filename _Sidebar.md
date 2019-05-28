@@ -3,4 +3,4 @@
 1. [Objectives](https://github.com/bounteous/PackTrack-Api/wiki/Objectives)
 
 ## Project management
-1. [Work method](https://github.com/bounteous/PackTrack-Api/wiki/WorkMethod)
+1. [Work method](https://github.com/bounteous/PackTrack-Api/wiki/Work-Method)

@@ -37,6 +37,17 @@ Q: Can I delete my messages?
 
 As of PackTrack-Api, you can always delete any messages you sent or received in any one-on-one conversation (it's only implemented on the api at the moment). You can also clear the entire chat history on both ends. On PackTrapc-App deleted messages do not leave a mark in the chat.
 
+Q: How do I log out?
+
+Most users don't need to log out of PackTrack-App:
+
+    You can use PackTrack-App on many devices at the same time. Just use the same username to log in on all devices.
+    You can go to Settings > Data and Storage > Storage Usage> Clear cache to free up space on your device without logging out.
+    If you use the app with multiple username, you can switch between accounts without logging out.
+    If you use it on a shared device, you can set up a passcode in Settings > Privacy and Security to make sure only you have access to your account.
+
+If you log out, you will keep all your cloud messages. However, you will lose all your Secret Chats and all messages inside those secret chats when you log out.
+
 ## Non Functional requirements
 
 Q: What makes PackTrack-Api cool?

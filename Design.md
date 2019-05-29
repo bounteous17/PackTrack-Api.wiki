@@ -46,4 +46,4 @@ DynamicDocument documents work in the same way as Document but any data / attrib
 ![alt text](https://i.imgur.com/DQaoVzy.png)
 ![alt text](https://i.imgur.com/3Jz50iP.png)
 ![alt text](https://i.imgur.com/tmexvjg.png)
-![alt text](https://i.imgur.com/tmexvjg.png)
+

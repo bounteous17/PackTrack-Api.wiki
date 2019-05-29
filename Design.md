@@ -14,5 +14,10 @@ Happily MongoDB isn’t a relational database, so we’re not going to do it tha
 
 An API class model is typically associated with the users requests. In a relational database, to display a post request with its results, we would have to retrieve the request data from the we bserver and then query the database again for retrieving the cdata associated with the user request. This works, but there is no real reason to be storing the API requests separately from their associated responses, other than to work around the relational model. Using MongoDB we can store the comments as a list of embedded documents directly on a post document. An embedded document should be treated no differently than a regular document; it just doesn’t have its own collection in the database. Using MongoEngine, we can define the structure of embedded documents, along with utility methods, in exactly the same way we do with regular documents:
 
-
 ![alt text](https://imgur.com/LQbC2ac.png)
+
+This will print the titles of our posts, one on each line. But what if we want to access the type-specific data (RedisDB)? One way is simply to use the objects attribute of a subclass of redis JWT data:
+
+So now we’ve got a couple of posts in our database, how do we display them? Each document class (i.e. any class that inherits either directly or indirectly from Document) has an objects attribute, which is used to access the documents in the database collection associated with that class. So let’s see how we can get our JWT tokens:
+
+![alt text](https://imgur.com/wd6LXoH.png)

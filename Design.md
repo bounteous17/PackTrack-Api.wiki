@@ -7,3 +7,10 @@ In our Tumblelog application we need to store several different types of informa
 Just as if we were using a relational database with an ORM, we need to define which fields a User may have, and what types of data they might store:
 
 ![alt text](https://imgur.com/W9VTmG9.png)
+
+Happily MongoDB isn’t a relational database, so we’re not going to do it that way. As it turns out, we can use MongoDB’s schemaless nature to provide us with a much nicer solution. We will store all of the posts in one collection and each post type will only store the fields it needs. If we later want to add messages, we don’t have to modify the collection at all, we just start using the new fields we need to support messages posts. This fits with the Object-Oriented principle of inheritance nicely. We can think of Post as a base class, and TextPost, ImagePost and LinkPost as subclasses of Post. In fact, MongoEngine supports this kind of modeling out of the box — all you need do is turn on inheritance by setting allow_inheritance to True in the meta:
+
+An API class model is typically associated with the users requests. In a relational database, to display a post request with its results, we would have to retrieve the request data from the we bserver and then query the database again for retrieving the cdata associated with the user request. This works, but there is no real reason to be storing the API requests separately from their associated responses, other than to work around the relational model. Using MongoDB we can store the comments as a list of embedded documents directly on a post document. An embedded document should be treated no differently than a regular document; it just doesn’t have its own collection in the database. Using MongoEngine, we can define the structure of embedded documents, along with utility methods, in exactly the same way we do with regular documents:
+
+
+![alt text](https://imgur.com/LQbC2ac.png)

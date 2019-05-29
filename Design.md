@@ -37,3 +37,9 @@ One of the benefits of MongoDB is dynamic schemas for a collection, whilst data 
 DynamicDocument documents work in the same way as Document but any data / attributes set to them will also be saved
 
 ## GUI
+
+![alt text](https://i.imgur.com/szTWN0V.png)
+![alt text](https://i.imgur.com/FhdvGdG.png)
+![alt text](https://i.imgur.com/FhdvGdG.png)
+![alt text](https://i.imgur.com/FhdvGdG.png)
+![alt text](https://i.imgur.com/FhdvGdG.png)

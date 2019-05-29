@@ -22,7 +22,7 @@ So now we’ve got a couple of posts in our database, how do we display them? Ea
 
 ![alt text](https://imgur.com/wd6LXoH.png)
 
-#### Accessing JWT relational data in MongoDB
+#### How is JWT relational data designed
 
 In MongoDB, a document is roughly equivalent to a row in an RDBMS. When working with relational databases, rows are stored in tables, which have a strict schema that the rows follow. MongoDB stores documents in collections rather than tables — the principal difference is that no schema is enforced at a database level.
 

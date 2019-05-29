@@ -25,6 +25,16 @@ Android software development is the process by which new applications are create
 #### iOS
 Currently app build is only available to iOS11 users. You will need to have at least an iPhone 6S/SE, or alternatively an iPad Mini 4, iPad Pro, iPad Air 2 or iPad 2017 device. This mobile app does not support iPhone 5S, 6, 6 Plus; iPad Air, Mini 2, Mini 3, iPod Touch.
 
+###### SDK 2016
+
+The iOS SDK (Software Development Kit) (formerly iPhone SDK) is a software development kit developed by Apple Inc. The kit allows for the development of mobile apps on Apple's iOS operating system.
+
+While originally developing iPhone prior to its unveiling in 2007, Apple's then-CEO Steve Jobs did not intend to let third-party developers build native apps for iOS, instead directing them to make web applications for the Safari web browser. However, backlash from developers prompted the company to reconsider, with Jobs announcing in October 2007 that Apple would have a software development kit available for developers by February 2008. The SDK was released on March 6, 2008.
+
+The SDK is a free download for users of Mac personal computers. It is not available for Microsoft Windows PCs. The SDK contains sets giving developers access to various functions and services of iOS devices, such as hardware and software attributes. It also contains an iPhone simulator to mimic the look and feel of the device on the computer while developing. New versions of the SDK accompany new versions of iOS. In order to test applications, get technical support, and distribute apps through App Store, developers are required to subscribe to the Apple Developer Program.
+
+Combined with Xcode, the iOS SDK helps developers write iOS apps using officially supported programming languages, including Swift and Objective-C. Other companies have also created tools that allow for the development of native iOS apps using their respective programming languages. 
+
 ## Functional requirements
 
 Q: App messaging?

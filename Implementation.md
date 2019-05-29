@@ -1,5 +1,3 @@
-# Install guide
-
 ## Pip
 
 #### ArchLinux / Manjaro

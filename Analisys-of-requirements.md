@@ -1,6 +1,6 @@
- ## User Requirements
+## User Requirements
 
-## Android
+#### Android
 If your Android smartphone or tablet meets or exceeds the following hardware and software requirements, you can download the beta and run the app without performing issues.
 
 - Android 6.0 (SDK 26) Oreo or higher
@@ -8,7 +8,7 @@ If your Android smartphone or tablet meets or exceeds the following hardware and
 - At least 2GB of system RAM
 - GPU requirements: Qualcomm Adreno 530 or higher, ARM Mali-G71 MP20, ARM Mali-G72 MP12 or higher
 
-#### SDK >= 26
+###### SDK >= 26
 
 The Android software development kit (SDK) includes a comprehensive set of development tools. These include a debugger, libraries, a handset emulator based on QEMU, documentation, sample code, and tutorials. Currently supported development platforms include computers running Linux (any modern desktop Linux distribution), Mac OS X 10.5.8 or later, and Windows 7 or later. As of March 2015, the SDK is not available on Android itself, but software development is possible by using specialized Android applications.
 
@@ -18,7 +18,7 @@ Enhancements to Android's SDK go hand-in-hand with the overall Android platform 
 
 Android applications are packaged in .apk format and stored under /data/app folder on the Android OS (the folder is accessible only to the root user for security reasons). APK package contains .dex files (compiled byte code files called Dalvik executables), resource files, etc. 
 
-#### Development
+###### Development
 
 Android software development is the process by which new applications are created for devices running the Android operating system. Google states that "Android apps can be written using Kotlin, Java, and C++ languages" using the Android software development kit (SDK), while using other languages is also possible. All non-JVM languages, such as Go, JavaScript, C, C++ or assembly, need the help of JVM language code, that may be supplied by tools, likely with restricted API support. Some languages/programming tools allow cross-platform app support, i.e. for both Android and iOS. Third party tools, development environments and language support have also continued to evolve and expand since the initial SDK was released in 2008. In addition, with major business entities like Walmart, Amazon, Bank of America etc. eyeing to engage and sell through mobiles, mobile application development is witnessing a transformation.
 

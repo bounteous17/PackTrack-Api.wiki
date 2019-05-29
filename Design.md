@@ -21,3 +21,17 @@ This will print the titles of our posts, one on each line. But what if we want t
 So now we’ve got a couple of posts in our database, how do we display them? Each document class (i.e. any class that inherits either directly or indirectly from Document) has an objects attribute, which is used to access the documents in the database collection associated with that class. So let’s see how we can get our JWT tokens:
 
 ![alt text](https://imgur.com/wd6LXoH.png)
+
+#### Accessing JWT relational data in MongoDB
+
+In MongoDB, a document is roughly equivalent to a row in an RDBMS. When working with relational databases, rows are stored in tables, which have a strict schema that the rows follow. MongoDB stores documents in collections rather than tables — the principal difference is that no schema is enforced at a database level.
+
+MongoEngine allows you to define schemata for documents as this helps to reduce coding errors, and allows for utility methods to be defined on fields which may be present.
+
+To define a schema for a document, create a class that inherits from Document. Fields are specified by adding field objects as class attributes to the document class:
+
+[!alt text](https://imgur.com/egi2rmT.png)
+
+One of the benefits of MongoDB is dynamic schemas for a collection, whilst data should be planned and organised (after all explicit is better than implicit!) there are scenarios where having dynamic / expando style documents is desirable.
+
+DynamicDocument documents work in the same way as Document but any data / attributes set to them will also be saved

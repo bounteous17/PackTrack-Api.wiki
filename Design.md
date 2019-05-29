@@ -35,3 +35,5 @@ To define a schema for a document, create a class that inherits from Document. F
 One of the benefits of MongoDB is dynamic schemas for a collection, whilst data should be planned and organised (after all explicit is better than implicit!) there are scenarios where having dynamic / expando style documents is desirable.
 
 DynamicDocument documents work in the same way as Document but any data / attributes set to them will also be saved
+
+## GUI

@@ -30,7 +30,7 @@ MongoEngine allows you to define schemata for documents as this helps to reduce 
 
 To define a schema for a document, create a class that inherits from Document. Fields are specified by adding field objects as class attributes to the document class:
 
-[!alt text](https://imgur.com/egi2rmT.png)
+![alt text](https://imgur.com/egi2rmT.png)
 
 One of the benefits of MongoDB is dynamic schemas for a collection, whilst data should be planned and organised (after all explicit is better than implicit!) there are scenarios where having dynamic / expando style documents is desirable.
 

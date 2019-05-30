@@ -19,4 +19,4 @@
 1. [Description and experiments](https://github.com/bounteous/PackTrack-Api/wiki/Tests-and-results)
 
 ## Conclusions and future work
-1. [Conclusions and future work](https://github.com/bounteous/PackTrack-Api/wiki/Conclusions-and-future-workhttps://github.com/bounteous/PackTrack-Api/wiki/Conclusions-and-future-work)
+1. [Conclusions and future work](https://github.com/bounteous/PackTrack-Api/wiki/Conclusions-and-future-work)

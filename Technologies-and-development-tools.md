@@ -179,6 +179,8 @@ Due to the nature of the database design, typical use cases are session caching,
 
 ## Ionic
 
+![alt text](https://digitalscientists.com/wp-content/uploads/2018/02/logo-ionic-framework-thick.svg)
+
 Ionic is a complete open-source SDK for hybrid mobile app development created by Max Lynch, Ben Sperry and Adam Bradley of Drifty Co. in 2013. The original version was released in 2013 and built on top of AngularJS and Apache Cordova. However, The latest release was re-built as a set of Web Components, allowing the user to choose any user interface framework, such as Angular, React or Vue.js. It also allows the use of Ionic components with no user interface framework at all. Ionic provides tools and services for developing hybrid mobile, desktop, and Progressive Web Apps based on modern web development technologies and practices, using Web technologies like CSS, HTML5, and Sass. In particular, mobile apps can be built with these Web technologies and then distributed through native app stores to be installed on devices by utilizing Cordova or Capacitor.
 
 #### Services and features
@@ -251,6 +253,8 @@ Tsuquyomi - a Vim plugin which uses TSServer and provides features like code com
 
 ## JWT
 
+![alt text](https://jwt.io/img/logo-asset.svg)
+
 JWt (pronounced "jay-witty") is an open-source widget-centric web application framework for the Java programming language developed by Emweb. It has an API that uses established GUI application development patterns. The programming model is component-based and event-driven, similar to Swing.
 
 The goal of the library is to benefit from the stateful component model used in desktop applications APIs, applied to web development, instead of the traditional model–view–controller (MVC) model. Rather than using MVC at the level of a page, MVC is pushed to the level of individual components.
@@ -278,6 +282,8 @@ A 3D painting API for WebGL rendering, with fallback to server-side GPU accelera
 A 3D chart API (surfaces, points, bar charts, ...) supporting selection, intersection highlighting, height maps, isolines, ...
 
 ## Docker
+
+![alt text](https://www.linuxadictos.com/wp-content/uploads/logo-docker.jpg)
 
 Docker is a collection of interoperating software-as-a-service and platform-as-a-service offerings that employ operating-system-level virtualization to cultivate development and delivery of software inside standardized software packages called containers. The software that hosts the containers is called Docker Engine. It was first started in 2013 and is developed by Docker, Inc. The service has both free and premium tiers.
 

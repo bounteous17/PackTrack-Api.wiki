@@ -24,7 +24,7 @@ Up to Xcode 4.6.3, the Xcode suite used the GNU Debugger (GDB) as the back-end f
 
 On June 4, 2018, at the Apple Worldwide Developers Conference, Xcode version 10 was announced; a beta version was released the same day. Xcode 10 introduced support for the Dark Mode announced for macOS Mojave, the collaboration platforms Bitbucket and GitLab (in addition to GitHub), training machine learning models from playgrounds, and the new features in Swift 4.2 and Metal 2.1, as well as improvements to the editor and the project build system. Xcode 10 also dropped support for building 32-bit macOS apps and no longer supports Subversion integration.
 
-Xcode 10 was publicly released on September 17, 2018.[39] 
+Xcode 10 was publicly released on September 17, 2018.
 
 ###### Development
 

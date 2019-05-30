@@ -1,6 +1,6 @@
 ## Python
 
-![alt text](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/1024px-Python-logo-notext.svg.png)
+![alt text](https://python.rs/pylogo.png)
 
 #### Very Flexible
 

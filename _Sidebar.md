@@ -1,5 +1,4 @@
-## Cover page
-1. [Home](https://github.com/bounteous/PackTrack-Api/wiki)
+![alt text](https://imgur.com/POgOf3m.png)
 
 ## Introduction
 1. [Motivation](https://github.com/bounteous/PackTrack-Api/wiki/Motivations)

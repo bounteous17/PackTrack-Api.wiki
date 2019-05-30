@@ -1,4 +1,4 @@
-![alt text](https://imgur.com/POgOf3m.png)
+![alt text](https://imgur.com/xY6qAO3.png)
 
 ## Introduction
 1. [Motivation](https://github.com/bounteous/PackTrack-Api/wiki/Motivations)
